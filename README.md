@@ -2,13 +2,13 @@
 
 A single-file, static, client-side tool for testing Pay On Site (POS) integrations.
 
-**Live site:** https://csaudemont-tech.github.io/pos-test-suite/
+**Live site:** https://pos-test-suite.market-pay.com/
 
 ## About
 
 - **Fully client-side.** No backend, no server, no build step. The entire app is `index.html`.
 - **No secrets.** This repository is public and contains no API keys, tokens, or credentials.
-- **State is local.** All state lives in the browser via `localStorage`; nothing is sent to a server by the page itself.
+- **State is local.** Test results live in the browser via `localStorage`. Exception: the optional assistant chat panel sends the conversation (and the selected test context) to an external chat proxy (`CHAT_PROXY` in `index.html`).
 - **One external dependency:** the [`marked`](https://github.com/markedjs/marked) Markdown library, loaded at runtime from the jsDelivr CDN, plus Google Fonts. Everything else is self-contained.
 
 ## Hosting
